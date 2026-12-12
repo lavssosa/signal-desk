@@ -1,5 +1,7 @@
 # Signal Desk
 
+[Open the live demo](https://lavssosa.github.io/signal-desk/)
+
 A small, interactive lead inbox built with HTML, CSS and vanilla JavaScript. This is a front-end portfolio demo: contact records are fictional, no account is needed, and there is no server or analytics. Do not enter real personal data.
 
 ## Run locally
